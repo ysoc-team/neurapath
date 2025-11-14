@@ -1,0 +1,7 @@
+fastapi
+uvicorn[standard]
+pydantic
+numpy
+scikit-learn  # Placeholder for ML models
+tensorflow    # Placeholder for AI/ML models
+python-multipart

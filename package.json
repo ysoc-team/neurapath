@@ -1,0 +1,14 @@
+{
+  // ... other standard React/Vite fields
+  "dependencies": {
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0",
+    "@react-three/fiber": "^8.0.0",
+    "@react-three/drei": "^9.0.0",
+    "three": "^0.156.0",
+    "axios": "^1.6.0",
+    "framer-motion": "^10.16.4",
+    "@tensorflow/tfjs": "^4.14.0"
+  }
+  // ...
+}
