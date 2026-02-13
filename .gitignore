@@ -1,0 +1,19 @@
+# Node modules
+node_modules/
+dist/
+build/
+
+# Python
+backend/venv/
+*.pyc
+__pycache__/
+*.log
+
+# Environment variables
+.env
+.env.local
+
+# IDE
+.vscode/
+.idea/
+.DS_Store
